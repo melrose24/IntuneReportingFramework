@@ -1,0 +1,20 @@
+{
+    "Auth": {
+        "TenantId":     "YOUR-TENANT-ID",
+        "ClientId":     "YOUR-APP-CLIENT-ID",
+        "ClientSecret": "YOUR-APP-CLIENT-SECRET"
+    },
+    "Organisation": {
+        "Name":         "Your Organisation Name",
+        "LogoUrl":      ""
+    },
+    "Alerts": {
+        "TeamsWebhookUrl":          "",
+        "ComplianceThresholdPct":   90,
+        "PatchThresholdDays":       30
+    },
+    "Filters": {
+        "ExcludeDeviceNames":       [],
+        "IncludeOnlyOS":            []
+    }
+}
